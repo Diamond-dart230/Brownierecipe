@@ -1,0 +1,19 @@
+table {
+    border:2px solid black; 
+    border-collapse: collapse;
+    margin: 20px auto;
+}
+
+th { 
+    border-bottom:2px solid red;
+}
+
+td { 
+    border: 2px solid blue;
+    padding: 10px;
+}
+
+.captions { 
+    font-style: italic;
+    border: none;
+}
